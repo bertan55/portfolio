@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bertan Saglam - Junior Software Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Login Screen -->
+<div class="login-screen" id="loginScreen">
+    <div class="login-box">
+        <h1>Mein Portfolio</h1>
+        <p id="loginMessage">Geben Sie das Passwort ein</p>
+        <input type="password" class="login-input" id="passwordInput" placeholder="Passwort" autofocus>
+        <button class="login-btn" id="loginBtn">Zugriff</button>
+        <div class="error-message" id="errorMessage"></div>
+    </div>
+</div>
+
+<!-- Main App -->
+<div class="app-container" id="appContainer" style="display: none;">
+
+    <button class="hamburger" id="hamburgerBtn"><span></span><span></span><span></span></button>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="sidebar-avatar"><img src="profile.png" alt="Bertan Saglam"></div>
+            <h1>Bertan Saglam</h1>
+            <p class="sidebar-subtitle">Junior Developer</p>
+        </div>
+        <div class="contact-section">
+            <h3>Kontakt</h3>
+            <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                <div class="contact-info">
+                    <div class="contact-label">Email</div>
+                    <div class="contact-value"><a href="mailto:bertansaglam.55@gmail.com">bertansaglam.55@gmail.com</a></div>
+                </div>
+            </div>
+            <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                <div class="contact-info">
+                    <div class="contact-label">Telefon</div>
+                    <div class="contact-value">+43 660 609 1978</div>
+                </div>
+            </div>
+            <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div class="contact-info">
+                    <div class="contact-label">Standort</div>
+                    <div class="contact-value">Wien, Österreich</div>
+                </div>
+            </div>
+            <div class="contact-item">
+                <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+                <div class="contact-info">
+                    <div class="contact-label">LinkedIn</div>
+                    <div class="contact-value"><a href="https://linkedin.com/in/bertan-saglam-50b3a63ba" target="_blank">bertan-saglam</a></div>
+                </div>
+            </div>
+            <div class="contact-item">
+                <div class="contact-icon"><i class="fab fa-github"></i></div>
+                <div class="contact-info">
+                    <div class="contact-label">GitHub</div>
+                    <div class="contact-value"><a href="https://github.com/bertan55" target="_blank">github.com/bertan55</a></div>
+                </div>
+            </div>
+        </div>
+        <div class="sidebar-footer">
+            <div class="social-icons">
+                <a href="https://github.com/bertan55" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/bertan-saglam-50b3a63ba" target="_blank" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:bertansaglam.55@gmail.com" class="social-icon"><i class="fas fa-envelope"></i></a>
+            </div>
+            <button class="logout-btn" id="logoutBtn">
+                <i class="fas fa-sign-out-alt" style="margin-right:0.4rem;font-size:0.75rem;"></i>Logout
+            </button>
+        </div>
+    </aside>
+
+    <main class="main-content page" style="display:flex;">
+        <div class="hero">
+            <div class="hero-eyebrow">
+                <span class="hero-tag">Portfolio</span>
+                <div class="hero-line"></div>
+            </div>
+            <h2>Hallo, ich bin<br><span>Bertan Saglam</span></h2>
+            <p>Junior Software Developer mit Leidenschaft für sauberen Code, moderne Interfaces und elegante Lösungen.</p>
+        </div>
+
+        <div class="section-label"><h3>Highlights</h3></div>
+
+        <div class="blocks-container">
+
+            <a href="./sites/aboutme.html" class="floating-block">
+                <div class="block-header">
+                    <div class="block-icon"><i class="fas fa-user"></i></div>
+                    <div class="block-meta">
+                        <div class="floating-block-title">Über mich</div>
+                        <div class="block-tag">Profil</div>
+                    </div>
+                </div>
+                <div class="block-expand-hint"><i class="fas fa-arrow-right"></i> Mehr erfahren</div>
+            </a>
+
+            <a href="./sites/projekts.html" class="floating-block">
+                <div class="block-header">
+                    <div class="block-icon"><i class="fas fa-rocket"></i></div>
+                    <div class="block-meta">
+                        <div class="floating-block-title">ApexMatch</div>
+                        <div class="block-tag">Projekt</div>
+                    </div>
+                </div>
+                <div class="block-expand-hint"><i class="fas fa-arrow-right"></i> Mehr erfahren</div>
+            </a>
+
+            <a href="./sites/portfolioinfo.html" class="floating-block">
+                <div class="block-header">
+                    <div class="block-icon"><i class="fas fa-code"></i></div>
+                    <div class="block-meta">
+                        <div class="floating-block-title">Dieses Portfolio</div>
+                        <div class="block-tag">Projekt</div>
+                    </div>
+                </div>
+                <div class="block-expand-hint"><i class="fas fa-arrow-right"></i> Mehr erfahren</div>
+            </a>
+
+
+        </div>
+
+        <div class="section-label" style="margin-top: 2.5rem;"><h3>Skills</h3></div>
+        <div class="skills-grid">
+            <span class="skill-pill"><i class="fab fa-html5"></i> HTML5</span>
+            <span class="skill-pill"><i class="fab fa-css3-alt"></i> CSS3</span>
+            <span class="skill-pill"><i class="fab fa-js"></i> JavaScript</span>
+            <span class="skill-pill"><i class="fab fa-java"></i> Java</span>
+            <span class="skill-pill"><i class="fas fa-mobile-alt"></i> Responsive Design</span>
+            <span class="skill-pill"><i class="fab fa-git-alt"></i> Git</span>
+            <span class="skill-pill"><i class="fas fa-terminal"></i> TypeScript (Grundlagen)</span>
+            <span class="skill-pill"><i class="fas fa-file-word"></i> MS Office</span>
+            <span class="skill-pill"><i class="fas fa-shield-alt"></i> Bundesheer 2022</span>
+            <span class="skill-pill"><i class="fas fa-puzzle-piece"></i> WebStorm / IntelliJ</span>
+        </div>
+    </main>
+
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
